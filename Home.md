@@ -34,6 +34,7 @@ There are about 5 individual scenes:
 Every scene except the main page has a back button for ease of navigation.
 I designed the 3D assets using Microsoft Paint 3D. 
 
+### Made by Sandeep and Pooja 
 
 
 
@@ -47,4 +48,3 @@ I designed the 3D assets using Microsoft Paint 3D.
 
 
 
-I personally found it difficult to memorise the types of bonds, lattices, shapes of orbitals when I was in school (sigh), after learning a few things about augmented reality it became clear what my first project should be. 
